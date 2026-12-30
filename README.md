@@ -32,3 +32,24 @@ Designed and configured a two-site enterprise network connecting **Kochi HQ** an
 * **ACL Policy Enforcement:** Confirmed `HR-PC` (`192.168.10.10`) receives `Destination host unreachable` when pinging `192.168.30.10` while retaining reachability to `192.168.40.10`.
 
 ![ACL Verification](acl_verification.png)
+
+################################################################################################################################################################
+
+---
+
+## Project 2: Linux Server Hardening & Automated Health Monitor (Ubuntu LTS)
+
+### Overview
+Provisioned a headless **Ubuntu 26.04 LTS Server** in Oracle VirtualBox using NAT port forwarding (`2222 -> 22`, `8080 -> 80`), hardened network access with UFW, deployed an Nginx web server, and automated system health logging via Bash and Cron.
+
+### Key Tasks Implemented
+* **Remote Administration (SSH):** Configured OpenSSH server and managed the Linux instance remotely via Windows PowerShell (`ssh -p 2222`).
+* **Host Firewall Hardening (UFW):** Enabled Uncomplicated Firewall (`ufw`) with a default-deny incoming policy, permitting only `OpenSSH` (Port 22) and `Nginx HTTP` (Port 80).
+* **Service Deployment (Nginx):** Installed and verified Nginx serving live HTTP traffic to the host browser on `http://127.0.0.1:8080`.
+* **Bash & Cron Automation ([`health_check.sh`](project-2-Linux-Monitor/health_check.sh)):** Built an executable Bash monitoring script capturing CPU load (`uptime`), memory utilization (`free -m`), root disk usage (`df -h`), and service health (`systemctl is-active nginx/ssh`), scheduled every minute via `crontab`.
+
+### Verification & Screenshots
+![Nginx Live Verification](project-2-Linux-Monitor/nginx_live.png)
+
+![Automated Health Monitor Log](project-2-Linux-Monitor/linux_monitor.png)
+
