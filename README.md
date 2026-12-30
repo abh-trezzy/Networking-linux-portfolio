@@ -47,10 +47,13 @@ Provisioned a headless **Ubuntu 26.04 LTS Server** in Oracle VirtualBox using NA
 * **Host Firewall Hardening (UFW):** Enabled Uncomplicated Firewall (`ufw`) with a default-deny incoming policy, permitting only `OpenSSH` (Port 22) and `Nginx HTTP` (Port 80).
 * **Service Deployment (Nginx):** Installed and verified Nginx serving live HTTP traffic to the host browser on `http://127.0.0.1:8080`.
 * **Bash & Cron Automation ([`health_check.sh`](project-2-Linux-Monitor/health_check.sh)):** Built an executable Bash monitoring script capturing CPU load (`uptime`), memory utilization (`free -m`), root disk usage (`df -h`), and service health (`systemctl is-active nginx/ssh`), scheduled every minute via `crontab`.
+  
+### Verification & Screenshots
+![Nginx Live Verification](project-2-Linux-Monitor/nginx_live.png)
 
-  ##############################################################################################################################################################
+![Automated Health Monitor Log](project-2-Linux-Monitor/linux_monitor.png)
 
-  ---
+---
 
 ## Project 3: Live Packet Capture & Protocol Analysis (Wireshark)
 
@@ -67,10 +70,4 @@ Captured and inspected live network traffic on a Windows workstation using **Wir
 ![Wireshark DNS Query & Response](project-3-Wireshark-Analysis/wireshark_dns.png)
 
 ![Wireshark TCP 3-Way Handshake](project-3-Wireshark-Analysis/wireshark_tcp_http.png)
-
-
-### Verification & Screenshots
-![Nginx Live Verification](project-2-Linux-Monitor/nginx_live.png)
-
-![Automated Health Monitor Log](project-2-Linux-Monitor/linux_monitor.png)
 
