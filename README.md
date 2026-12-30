@@ -48,6 +48,27 @@ Provisioned a headless **Ubuntu 26.04 LTS Server** in Oracle VirtualBox using NA
 * **Service Deployment (Nginx):** Installed and verified Nginx serving live HTTP traffic to the host browser on `http://127.0.0.1:8080`.
 * **Bash & Cron Automation ([`health_check.sh`](project-2-Linux-Monitor/health_check.sh)):** Built an executable Bash monitoring script capturing CPU load (`uptime`), memory utilization (`free -m`), root disk usage (`df -h`), and service health (`systemctl is-active nginx/ssh`), scheduled every minute via `crontab`.
 
+  ##############################################################################################################################################################
+
+  ---
+
+## Project 3: Live Packet Capture & Protocol Analysis (Wireshark)
+
+### Overview
+Captured and inspected live network traffic on a Windows workstation using **Wireshark** and **Npcap** to analyze DNS resolution, ICMP reachability, and TCP connection establishment at the packet header level.
+
+### Protocols & Traffic Analyzed
+* **DNS Resolution (`dns` filter):** Verified UDP port 53 `Standard query A` and `Standard query response` packets resolving `example.com` after flushing the local DNS resolver cache (`ipconfig /flushdns`).
+* **TCP 3-Way Handshake & HTTP (`tcp.port == 80` filter):** Inspected the complete TCP connection lifecycle—client `[SYN]`, server `[SYN, ACK]`, client `[ACK]`—followed by HTTP `HEAD` header exchange.
+* **ICMP Diagnostics (`icmp` filter):** Verified Layer 3 round-trip latency and TTL values across `Echo (ping) request` and `Echo (ping) reply` packets.
+* **Raw Capture Artifact:** Included [`protocol_analysis.pcapng`](project-3-Wireshark-Analysis/protocol_analysis.pcapng) for full packet-level inspection.
+
+### Verification & Screenshots
+![Wireshark DNS Query & Response](project-3-Wireshark-Analysis/wireshark_dns.png)
+
+![Wireshark TCP 3-Way Handshake](project-3-Wireshark-Analysis/wireshark_tcp_http.png)
+
+
 ### Verification & Screenshots
 ![Nginx Live Verification](project-2-Linux-Monitor/nginx_live.png)
 
