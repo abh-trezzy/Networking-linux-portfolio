@@ -26,12 +26,12 @@ Designed and configured a two-site enterprise network connecting **Kochi HQ** an
 * **Firewall Security (Extended ACL):** Applied an inbound ACL (`BLOCK_HR_TO_SERVERS`) on `Gig0/0.10` blocking HR (`192.168.10.0/24`) from reaching internal servers (`192.168.30.0/24`) while permitting cross-branch traffic to Bengaluru.
 
 ### Verification & Screenshots
-![Network Topology](project-1-Cisco-Network/topology.png)
+![Network Topology](project-1-Cisco_Network/topology.png)
 
 * **Inter-VLAN & OSPF Connectivity:** Verified end-to-end ICMP reachability from `ENG-PC` (`192.168.20.10`) to `Internal-Server` (`192.168.30.10`) and `BLR-PC` (`192.168.40.10`).
 * **ACL Policy Enforcement:** Confirmed `HR-PC` (`192.168.10.10`) receives `Destination host unreachable` when pinging `192.168.30.10` while retaining reachability to `192.168.40.10`.
 
-![ACL & OSPF Verification](project-1-Cisco-Network/acl_verification.png)
+![ACL & OSPF Verification](project-1-Cisco_Network/acl_verification.png)
 
 ################################################################################################################################################################
 
