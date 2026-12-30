@@ -67,7 +67,7 @@ Captured and inspected live network traffic on a Windows workstation using **Wir
 * **Raw Capture Artifact:** Included [`protocol_analysis.pcapng`](project-3-Wireshark-Analysis/protocol_analysis.pcapng) for full packet-level inspection.
 
 ### Verification & Screenshots
-![Wireshark DNS Query & Response](project-3-Wireshark-Analysis/wireshark_dns.png)
+![Wireshark DNS Query & Response](project-3-Wireshark-analysis/wireshark_dns.png)
 
-![Wireshark TCP 3-Way Handshake](project-3-Wireshark-Analysis/wireshark_tcp_http.png)
+![Wireshark TCP 3-Way Handshake](project-3-Wireshark-analysis/wireshark_tcp_http.png)
 
