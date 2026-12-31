@@ -71,3 +71,20 @@ Captured and inspected live network traffic on a Windows workstation using **Wir
 
 ![Wireshark TCP 3-Way Handshake](project-3-Wireshark-analysis/wireshark_tcp_http.png)
 
+---
+
+## Project 4: Automated Network Latency & Port Availability Monitor (Python)
+
+### Overview
+Developed a lightweight, cross-platform **Python network diagnostic utility** (`net_monitor.py`) that automates Layer 3 ICMP reachability checks and Layer 4 TCP/UDP port availability audits across critical external DNS and web endpoints.
+
+### Key Features Implemented
+* **ICMP Reachability Checks (`subprocess`):** Executes cross-platform `ping` probes (`-n 1` on Windows, `-c 1` on Linux) to verify host availability (`UP` / `DOWN`) without manual command repetition.
+* **TCP/UDP Port Audits (`socket`):** Tests live socket connections with a 2-second timeout across standard infrastructure ports—DNS (`Port 53`), HTTP (`Port 80`), and HTTPS (`Port 443`)—to distinguish host-level outages from service-level firewall blocks.
+* **Timestamped NOC Reporting:** Generates clean, aligned console logs with execution timestamps for rapid incident triage.
+* **Source Code:** Included [`net_monitor.py`](project-4-Python-Network-Monitor/net_monitor.py) for local execution on Windows or Linux.
+
+### Verification & Output
+![Python Network Monitor Output](project-4-Python-Network-Monitor/net_monitor_output.png)
+
+
